@@ -1,0 +1,1 @@
+Hey so I tried organising my folder so that just the main page was accessible from the first layer of the folder, but whenever I put the subpages deeper into the folder, the subpages weren't able to navigate back to the main page. ¯\_(ツ)_/¯
